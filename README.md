@@ -1,6 +1,16 @@
-# Здравей! Аз съм Марто 👋
+# Hi, I'm Martin (Martou2000)
 
-Уча програмиране и уеб разработка.
-Работя на Linux (Mint, Ubuntu, Nobara) и си развивам свои собствени проекти.
+I'm learning web development and improving my skills in Linux, servers, and basic programming.
 
-- Интересувам се от сайтове, Minecraft сървъри, AI и мрежи
+### Technologies & Tools
+- Linux (Mint, Ubuntu, Nobara)
+- HTML, CSS, JavaScript (basics)
+- Git & GitHub
+- Nginx, SSH, NAS and servers 
+- Networking fundamentals
+
+### What I'm focusing on
+- Building small web projects
+- Learning backend development
+
+Thanks for visiting my profile!
