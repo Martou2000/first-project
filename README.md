@@ -4,4 +4,3 @@
 Работя на Linux (Mint, Ubuntu, Nobara) и си развивам свои собствени проекти.
 
 - Интересувам се от сайтове, Minecraft сървъри, AI и мрежи
-- Работя по: MartoTube, AI assistant за уеб, RCON панел
